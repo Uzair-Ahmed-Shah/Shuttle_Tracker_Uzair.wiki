@@ -12,7 +12,7 @@ We aim for a **minimal setup using in-memory variables or file-based storage**, 
 
 ## 🎯 Goals
 
-- Store and update the driver's current **location/status**
+- In-memory storage and update of driver's current **location/status**
 - Allow the frontend (students) to **poll** the backend and fetch this status
 - Keep the system **lightweight and modular** for now
 - Prepare for later integration with **Redis** (for real-time) or **MongoDB**
